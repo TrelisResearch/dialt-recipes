@@ -5,7 +5,7 @@ description = "Inbound Twilio Media Streams reference bridge for Dialt."
 requires-python = ">=3.11"
 dependencies = [
     "dialt-sdk>=0.44.0",
-    "dialt-recipes @ git+https://github.com/dialt-ai/dialt-recipes.git",
+    "dialt-recipes @ git+https://github.com/TrelisResearch/dialt-recipes.git",
     "fastapi>=0.115",
     "numpy>=1.26",
     "python-multipart>=0.0.18",

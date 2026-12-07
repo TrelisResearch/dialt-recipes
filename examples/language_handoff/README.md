@@ -36,7 +36,7 @@ npm start
 Open http://localhost:3000, start the conversation and allow the microphone. Speak to begin;
 there is no automatic greeting. Headphones help prevent the microphone picking up playback.
 The plain UI uses Dialt's Manrope font, ink and orange from the
-[design kit](https://github.com/dialt-ai/dialt/blob/main/docs/dialt-design-system.md).
+[design kit](https://github.com/Trelis-LTD/dialt/blob/main/docs/dialt-design-system.md).
 
 ## How it works
 
