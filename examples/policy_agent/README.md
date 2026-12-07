@@ -28,7 +28,7 @@ and repeated conditions without additional developer settings. Guidance cannot g
 hard stop or undo an action already taken. A short call may end before monitoring settles;
 errors and incomplete checks remain visible, not counted as successful monitoring.
 
-The API contract lives in [Dialt's policy design](https://github.com/dialt-ai/dialt/blob/main/docs/policy-agent.md).
+The API contract lives in [Dialt's policy design](https://github.com/Trelis-LTD/dialt/blob/main/docs/policy-agent.md).
 This recipe requires `dialt-sdk>=0.40.0`.
 
 ## Run the cases
